@@ -16,7 +16,7 @@ public class MainActivity extends Activity {
     String selected = "";
 
     String[] catalog = {
-        "Item catalog not connected yet"
+        "Food", "Tools", "Weapons", "Collectibles", "Gadgets", "Materials", "Other Items"
     };
 
     @Override
